@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-21T11:51:07+00:00">
+<yml_catalog date="2026-12-22T11:38:40+00:00">
   <shop>
     <name>StekloRoll</name>
     <company>ИП Карцев Артём Александрович</company>
@@ -14,7 +14,7 @@
     </categories>
     <offers>
       <offer id="221295256522">
-        <name>Цельностеклянная перегородка StekloRoll для офиса 3000x2400 мм</name>
+        <name>Цельностеклянная перегородка для офиса 3000×2400 мм StekloRoll</name>
         <vendor>StekloRoll</vendor>
         <vendorCode>SR-GL-3000x2400</vendorCode>
         <url>https://stekloroll.ru/razdvizhnoe_bezramnoe_osteklenie/tproduct/1321766971-221295256522-tselnosteklyannaya-peregorodka-steklorol/</url>
@@ -23,7 +23,7 @@
         <categoryId>2</categoryId>
         <picture>https://stekloroll.ru/catalog/assets/221295256522-1.webp</picture>
         <picture>https://stekloroll.ru/catalog/assets/221295256522-2.jpg</picture>
-        <description>Цельностеклянная перегородка стандартного размера 3000x2400 мм для офиса, магазина или коммерческого помещения. В стандартную комплектацию входят закаленное стекло, профиль и фурнитура.</description>
+        <description>Цельностеклянная перегородка шириной 3000 мм и высотой 2400 мм разделяет офис на рабочие зоны и пропускает дневной свет. В комплект входят закалённое стекло, профиль и фурнитура.</description>
         <sales_notes>Предоплата; самовывоз; доставка по согласованию. Цена без монтажа.</sales_notes>
         <param name="Материал">Закалённое стекло, фурнитура, профиль</param>
         <param name="Регион монтажа">Москва и Московская область</param>
@@ -31,7 +31,7 @@
         <param name="is_checkout_enabled">false</param>
       </offer>
       <offer id="957708253232">
-        <name>Безрамное раздвижное остекление StekloRoll 3000x2400 мм</name>
+        <name>Безрамное раздвижное остекление террасы 3000×2400 мм StekloRoll</name>
         <vendor>StekloRoll</vendor>
         <vendorCode>SR-FG-3000x2400</vendorCode>
         <url>https://stekloroll.ru/razdvizhnoe_bezramnoe_osteklenie/tproduct/1321766971-957708253232-bezramnoe-osteklenie-stekloroll-3000x240/</url>
@@ -42,7 +42,7 @@
         <picture>https://stekloroll.ru/catalog/assets/957708253232-1.jpg</picture>
         <picture>https://stekloroll.ru/catalog/assets/957708253232-2.jpg</picture>
         <picture>https://stekloroll.ru/catalog/assets/957708253232-4.jpg</picture>
-        <description>Безрамное раздвижное остекление стандартного размера 3000x2400 мм для веранды, террасы или беседки. В стандартную комплектацию входит система из закаленного стекла и алюминиевого профиля.</description>
+        <description>Безрамное раздвижное остекление для вертикального проёма террасы, веранды или беседки шириной 3000 мм и высотой 2400 мм. Створки из закалённого стекла сдвигаются в сторону по направляющим. В комплект входит алюминиевый профиль.</description>
         <sales_notes>Предоплата; самовывоз; доставка по согласованию. Цена без монтажа.</sales_notes>
         <param name="Материал">Закалённое стекло, алюминиевый профиль</param>
         <param name="Регион монтажа">Москва и Московская область</param>
@@ -50,7 +50,7 @@
         <param name="is_checkout_enabled">false</param>
       </offer>
       <offer id="327594126102">
-        <name>Прозрачные рольставни StekloRoll для витрины 3000x2400 мм электропривод</name>
+        <name>Прозрачные рольставни для витрины 3000×2400 мм с электроприводом StekloRoll</name>
         <vendor>StekloRoll</vendor>
         <vendorCode>SR-RS-COM-3000x2400-AUTO</vendorCode>
         <url>https://stekloroll.ru/tproduct/1329696291-327594126102-prozrachnie-rolstavni-stekloroll-dlya-vi/</url>
@@ -58,7 +58,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://stekloroll.ru/prozrachnye-rolstavni/assets/work-3.webp</picture>
-        <description>Прозрачные рольставни стандартного размера 3000x2400 мм для витрины, павильона или магазина. В стандартную комплектацию входят полотно из монолитного поликарбоната и электропривод.</description>
+        <description>Прозрачные рольставни с электроприводом для витрины магазина, павильона или входной группы. Ширина 3000 мм, высота 2400 мм. В комплект входят полотно из монолитного поликарбоната, алюминиевый профиль и электропривод. Пульт и кнопка управления приобретаются отдельно.</description>
         <sales_notes>Предоплата; самовывоз; доставка по согласованию. Цена без монтажа.</sales_notes>
         <param name="Материал">Монолитный поликарбонат, алюминиевый профиль</param>
         <param name="Регион монтажа">Москва и Московская область</param>
@@ -66,7 +66,7 @@
         <param name="is_checkout_enabled">false</param>
       </offer>
       <offer id="337219104302">
-        <name>Прозрачные рольставни StekloRoll 3000x2400 мм ручной привод</name>
+        <name>Прозрачные рольставни для террасы 3000×2400 мм с ручным приводом StekloRoll</name>
         <vendor>StekloRoll</vendor>
         <vendorCode>SR-RS-3000x2400-MAN</vendorCode>
         <url>https://stekloroll.ru/tproduct/1329696291-337219104302-prozrachnie-rolstavni-stekloroll-3000x24/</url>
@@ -77,7 +77,7 @@
         <picture>https://stekloroll.ru/catalog/assets/337219104302-3.jpg</picture>
         <picture>https://stekloroll.ru/catalog/assets/337219104302-1.jpg</picture>
         <picture>https://stekloroll.ru/catalog/assets/337219104302-2.jpg</picture>
-        <description>Прозрачные рольставни стандартного размера 3000x2400 мм для веранды, террасы или беседки. В стандартную комплектацию входят полотно из монолитного поликарбоната и ручной привод.</description>
+        <description>Прозрачные рольставни с ручным приводом для проёма террасы, веранды или беседки шириной 3000 мм и высотой 2400 мм. В комплект входят полотно из монолитного поликарбоната, алюминиевый профиль и ручной привод.</description>
         <sales_notes>Предоплата; самовывоз; доставка по согласованию. Цена без монтажа.</sales_notes>
         <param name="Материал">Монолитный поликарбонат, алюминиевый профиль</param>
         <param name="Регион монтажа">Москва и Московская область</param>
@@ -85,7 +85,7 @@
         <param name="is_checkout_enabled">false</param>
       </offer>
       <offer id="SR-RS-900x1000-MAN">
-        <name>Прозрачные рольставни StekloRoll 900x1000 мм — ручной привод</name>
+        <name>Прозрачные рольставни 900×1000 мм с ручным приводом StekloRoll</name>
         <vendor>StekloRoll</vendor>
         <vendorCode>SR-RS-900x1000-MAN</vendorCode>
         <url>https://stekloroll.ru/catalog/prozrachnye-rolstavni-900x1000-ruchnye/</url>
@@ -93,7 +93,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://stekloroll.ru/prozrachnye-rolstavni/assets/gazebo-photo.webp</picture>
-        <description>Комплект прозрачных рольставней StekloRoll шириной 900 мм и высотой 1000 мм для небольшого проёма беседки, веранды или террасы. Ручное управление: ПИМ, защёлка и ручки. Цена за изделие 900×1000 мм. Доставка и монтаж в стоимость не входят и согласуются отдельно.</description>
+        <description>Комплект прозрачных рольставней для проёма беседки, веранды или террасы шириной 900 мм и высотой 1000 мм. Полотно из монолитного поликарбоната поднимается вручную. В комплект входят пружинно-инерционный механизм (ПИМ), защёлка и ручки.</description>
         <sales_notes>Предоплата. Цена без доставки и монтажа. Доставка и монтаж по согласованию.</sales_notes>
         <param name="Ширина, мм">900</param>
         <param name="Высота, мм">1000</param>
@@ -105,7 +105,7 @@
         <param name="is_checkout_enabled">false</param>
       </offer>
       <offer id="SR-RS-900x1000-AUTO-BUTTON">
-        <name>Прозрачные рольставни StekloRoll 900x1000 мм — электропривод с кнопкой</name>
+        <name>Прозрачные рольставни 900×1000 мм с электроприводом и кнопкой StekloRoll</name>
         <vendor>StekloRoll</vendor>
         <vendorCode>SR-RS-900x1000-AUTO-BUTTON</vendorCode>
         <url>https://stekloroll.ru/catalog/prozrachnye-rolstavni-900x1000-elektroprivod/</url>
@@ -113,7 +113,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://stekloroll.ru/prozrachnye-rolstavni/assets/terrace-photo.webp</picture>
-        <description>Комплект прозрачных рольставней StekloRoll шириной 900 мм и высотой 1000 мм для небольшого проёма беседки, веранды или террасы. В комплекте электропривод и кнопка управления. Радиоуправление и пульт не входят. Цена за изделие 900×1000 мм. Доставка и монтаж в стоимость не входят и согласуются отдельно.</description>
+        <description>Комплект прозрачных рольставней для проёма беседки, веранды или террасы шириной 900 мм и высотой 1000 мм. Электропривод поднимает и опускает полотно из монолитного поликарбоната нажатием кнопки. Кнопка управления входит в комплект. Радиоуправление и пульт не входят.</description>
         <sales_notes>Предоплата. Цена без доставки и монтажа. Доставка и монтаж по согласованию.</sales_notes>
         <param name="Ширина, мм">900</param>
         <param name="Высота, мм">1000</param>
